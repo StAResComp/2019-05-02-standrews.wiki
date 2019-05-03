@@ -8,5 +8,6 @@
 
 ## Workshop Etherpad (collaborative notebook)
 - https://pad.carpentries.org/2019-05-02-standrews (day 1)
-- https://pad.carpentries.org/2019-05-03-standrews (day 2)
 - https://bit.ly/2ZMp9Cw
+- https://pad.carpentries.org/2019-05-03-standrews (day 2)
+- https://bit.ly/2ZVXD5k
