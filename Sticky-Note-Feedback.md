@@ -17,7 +17,7 @@
 - Spend less time on plotting - this can be done in lots of other programmes
 - Perhaps a slightly more intuitive GUI could be used?
 
-### Gren Stickies (doing OK)
+### Green Stickies (doing OK)
 
 - We start from the beginning with Python
 - Good introduction to Python, very useful
@@ -34,3 +34,37 @@
 - Very clear & easy to follow, I like working with nano the most
 - Didn't attempt to cover too much: focus = more useful and clearer
 - using arrays - which will be useful for me
+
+## Python Lesson 2
+
+### Red Stickies (scope for improvement)
+
+- A little bit too fast-paced towards the end
+- Could show other editors -> why use e.g. Vim/Emacs/... (maybe too much for this course)
+- Some code of slides didn't match with the instructor
+- It should be made clear how to find the scripts (e.g. on email with all information sent to all students)
+- Can't think of anything
+- A slow pace and intermittent pause would be really helpful
+- This last part about the sys.argv was the onlt thing that I think I still don't totally understand, so maybe try & improve the explanation of this for next time
+- Not sure how to use Jupyter: where to save.run? [or to] use Python list (take the mean of 1 element in the list for example)
+- Fast, difficult to keep up sometimes
+- Not sure about sys_argv.py usage
+- Improvement. All good. Thank you.
+- Wish the pace was quicker that we can cover some later materials
+
+### Green Stickies (doing OK)
+
+- Instructor explained complex concepts in a very simple way
+- Detailed demonstration of the teaching of Python even to the level a beginner would benefit
+- Explanation step-by-step
+- Intro to Jupyter & nice to go through actual data
+- I really just liked all of it! Thanks!
+- Learning about writing script
+- Clear step by step explanations
+- Jupyter Notebook seem useful (also really like the sticky note system)
+- Really enjoyed having a play around with data!
+- In general I found it very clear and at the right pace
+- Great examples, very useful + good use of time
+- Good. Like how the final exercise integrates the previous knowledge
+- Well done! :) Very clearly explained
+- Further links in etherpad - great!
