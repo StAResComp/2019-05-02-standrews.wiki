@@ -68,3 +68,23 @@
 - Good. Like how the final exercise integrates the previous knowledge
 - Well done! :) Very clearly explained
 - Further links in etherpad - great!
+- I really enjoyed seeing how to write graphs to files
+
+## Git
+
+### Red Stickies (scope for improvement)
+
+### Green Stickies (doing OK)
+- Lots of useful staff to digest. Bright and enthusiastic delivery. Thanks
+- Very useful to have examples on how to use this tool (practically)
+- Very useful info. I had no idea where to start with GitHub before but now I do
+- Already had GitHub but was not clear on how to use it properly - I now understand what pull/push etc. functions are
+- Liked: good speed of presentation, explanations, good demonstration of commands
+- Good: like the jokes and real life examples of people learning and using Git bash and GitHub
+- I really enjoyed seeing how to interact with others!
+- Interaction with others with the GitHub repository
+- By going through collaborative examples gained mental framework of how git works
+- Practical exercises; Many different examples
+- A good hand on practice with Git
+- Easy to follow and very useful. Thank you
+- Easy to follow instructions for demos
