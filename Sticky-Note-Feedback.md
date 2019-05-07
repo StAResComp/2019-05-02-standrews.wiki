@@ -70,7 +70,7 @@
 - Further links in etherpad - great!
 - I really enjoyed seeing how to write graphs to files
 
-## Git:*
+## Git:
 
 ### Red Stickies (scope for improvement)
 - Didn't always have command line history visible when typing
