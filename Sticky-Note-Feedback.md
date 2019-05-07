@@ -70,9 +70,23 @@
 - Further links in etherpad - great!
 - I really enjoyed seeing how to write graphs to files
 
-## Git
+## Git:*
 
 ### Red Stickies (scope for improvement)
+- Didn't always have command line history visible when typing
+- Sometimes it would be helpful if the nano editor was left up a bit longer before closing off it
+- It can occasionally be a bit tricky to follow when moving between bash and nano and GitHub on the projector  
+- Git for non-text filed could have been a bit more elaborate (but was fine)
+- Could explain more on the conflict part
+- It was a bit harder to follow your code and output than yesterday because your layout was different
+- Very fast; need more pauses to allow to keep up
+- Alex's brain fast (drawing of a rabbit). My brain slow (drawing of a turtle). Bit fast sometimes...
+- I am absolutely beginner, so, everything was little bit too fast :-) Probably I will come again
+- The information flow of the workshop was interrupted. Sometimes, more in depth. Too fast!! More screens are needed with code/webpages/exercises/other, so that we can follow better (I got lost)
+- Pace of the lesson too fast for novice. Difficult to both work alongside and listen to instructor simultaneously
+- More workshop on common editors like Word etc.
+- Improvement: keep up the good work
+- Nothing to improve
 
 ### Green Stickies (doing OK)
 - Lots of useful staff to digest. Bright and enthusiastic delivery. Thanks
