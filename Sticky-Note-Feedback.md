@@ -1,3 +1,44 @@
+## Unix Shell
+
+### Yellow Stickies (scope for improvement)
+
+- Time balance not great: slow teaching, not enough exercises
+- Only issue was with getting the wi-fi set up!
+- It would have been useful to get a "dictionary" of commands to know which input <illegible> what
+- Less time can be spent for the first half of the course, which tend to be easier to follow
+- Nothing to improve <illegible>
+- Provide some hand-outs to facilitate note taking on what the codes we use mean. Make us save our work?
+- Add more about writing scripts in bash; more advanced material
+- Could be faster in the beginning (-> time for "more advanced" stuff in the end)
+- Spend a greater proportion of time on the loops rather than on navigating files etc.
+- Not enough time to get through all the material
+- The material aim to fit a actual scenario to the thing we're learning, but was turning into a bit non-intuitive, which is shame. But still good overall!
+- Probably More interactive is expected. Water [bottles] on each table [would] be [appreciated].
+- Issues with power sockets at start of day
+- Explain the "collaborative document" use for answer feedback (quickly)
+- Specify at the beginning how to save the script. Calculate better the times to avoid rushing in the last part.
+- Nil
+- Introducing sign of [command] before actually doing tasks
+
+### Orange Stickies (doing OK)
+
+- I really enjoyed learning about scripts
+- The very good support that helped to ensure everyone was <illegible> on the same <illegible>
+- The readily available helpers in the room
+- Started from basics and increased complexity
+- Loved the interactive element of multiple choice & possibility to ask questions
+- Good introduction. Online material so we can work on this at home. The sticky notes -> no distraction when people had problems
+- General structure of course (coding while progressing)
+- The most relatable examples I've seen on a course like this. Really help to grasp the concepts 😀
+- The course covered a big range from very basics to scripting, loops, variables etc in a morning, which is great!
+- Started from basics so didn't get lost
+- Well organised. Thanks.
+- Besides the two comments on the yellow post-it, everything was perfect and very useful, clear. i liked the communication page and the post-it strategy to get advice (smoothing the process)
+- Scripting - very useful
+- The teaching method was good
+- Showing how to work files, move files, view content and run loop. Really good.
+- Exercises help to understand
+
 ## Python Lesson 1
 
 ### Red Stickies (scope for improvement)
